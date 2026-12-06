@@ -1,4 +1,4 @@
-import database
+import database as database
 
 def ping():
     
