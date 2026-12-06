@@ -1,4 +1,4 @@
-import tasktracker.tasks as tasks
+from tasktracker import tasks
 
 def main():
     print(tasks.ping())
