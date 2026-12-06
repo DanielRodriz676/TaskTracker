@@ -1,4 +1,2 @@
-import tasks as tasks
-
-def main():
-    print(tasks.ping())
+def main() -> None:
+    print("Hello from tasktracker!")

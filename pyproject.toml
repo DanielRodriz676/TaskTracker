@@ -6,11 +6,11 @@ readme = "README.md"
 authors = [
     { name = "daniel Rodriz", email = "daniel.f.rodriz@gmail.com" }
 ]
-requires-python = ">=3.15"
+requires-python = ">=3.12"
 dependencies = []
 
 [project.scripts]
-tasktracker = "tasktracker:main"
+tasktracker = "tasktracker.cli:main"
 
 [build-system]
 requires = ["uv_build>=0.13.7,<0.14.0"]
