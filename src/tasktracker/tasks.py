@@ -1,8 +1,9 @@
 from tasktracker import database
 
+
 def ping():
     return f"tasks ok -> {database.ping()}"
 
 
-def inicializar():
+def initialize():
     database.create_table()
