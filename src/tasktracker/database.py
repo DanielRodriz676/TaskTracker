@@ -1,4 +1,5 @@
 import sqlite3
+from pathlib import Path
 
 
 def ping():
@@ -6,7 +7,7 @@ def ping():
 
 
 def create_connection():
-    return sqlite3.connect("./tasks.db")
+    return sqlite3.connect(str(Path.home()) + "/TaskTracker/tasks.db")
 
 
 def create_table():
